@@ -3,4 +3,5 @@ conda list >> my-data/list.txt
 # Install Claude CLI globally
 npm install -g @anthropic-ai/claude-code
 git clone https://github.com/emscripten-core/emsdk.git && cd emsdk
+wget -qO- https://astral.sh/uv/install.sh | sh
 
